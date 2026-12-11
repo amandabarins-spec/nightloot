@@ -1,0 +1,14 @@
+{
+  "name": "nightloot-offerwall",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NightLoot Offerwall.me publisher website and secure Vercel postback integration",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "vercel dev",
+    "check": "node --check api/offerwall-postback.js && node --check api/offerwall-url.js && node --check api/my-codes.js && node --check api/health.js && node --check lib/security.js && node --check lib/db.js"
+  },
+  "dependencies": { "pg": "^8.16.3" },
+  "devDependencies": { "vercel": "^50.1.3" }
+}
