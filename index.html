@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090710">
+  <meta name="description" content="Complete eligible offers on NightLoot and receive a verified code after approval.">
+  <title>NightLoot — Offers & Verification Codes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="top"><a class="brand" href="/">NIGHT<span>LOOT</span></a><span class="secure">● SECURE OFFERWALL</span></header>
+  <main class="wrap">
+    <section class="intro"><p class="eyebrow">COMPLETE OFFERS · GET YOUR CODE</p><h1>Welcome to <span>NightLoot.</span></h1><p>Choose an offer below, follow its instructions, and receive your verification code after Offerwall.me confirms completion.</p></section>
+    <section class="panel" aria-label="Offerwall"><div class="panel-head"><b>AVAILABLE OFFERS</b><span>POWERED BY OFFERWALL.ME</span></div>
+      <div id="wall-loading" class="state"><i class="spinner"></i><b>Loading offers…</b><small>Connecting to Offerwall.me</small></div>
+      <div id="wall-error" class="state hidden"><b>Offers could not be loaded</b><small id="wall-error-text">Please try again in a moment.</small><button id="retry-wall">Try again</button></div>
+      <iframe id="offerwall-frame" title="Offerwall.me offers" loading="eager" referrerpolicy="strict-origin-when-cross-origin" class="hidden"></iframe>
+    </section>
+    <p class="instructions"><b>How it works:</b> Complete an offer according to its instructions. Codes are issued only after a valid approval, for offers with a publisher payout of at least <b>$0.28</b>. Pending, rejected, reversed, or cancelled offers do not receive a valid code.</p>
+    <section class="codes panel" id="verification"><div class="panel-head"><b>YOUR VERIFICATION CODES</b><span class="live">● AUTO-REFRESH</span></div><div id="codes-list"><div class="empty"><b>No verified codes yet</b><small>Complete an eligible offer and wait for confirmation.</small></div></div><p class="expiry">Codes expire 48 hours after issue. Reversed or cancelled offers are invalidated.</p></section>
+  </main>
+  <footer>© <span id="year"></span> NightLoot</footer>
+  <script src="/app.js" defer></script>
+</body></html>
